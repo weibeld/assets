@@ -1,5 +1,7 @@
 ---
 source: https://www.innoq.com/de/podcast/140-architecture-communication-canvas/
+type: transcript
+content: INNOQ Podcast episode 140 "Architecture Communication Canvas: Dokumentation auf einer Seite" with Sven Johann and Benjamin Wolf from 4 December 2023
 notes: Content has been manually edited (fixed transcription errors, normalised speaker labels)
 ---
 

@@ -1,7 +1,7 @@
 ---
 source: https://maven.com/p/9eb113/how-i-run-my-business-operations-with-ai-agents-live-demo
 type: transcript
-content: Free lesson "How I Run My Business Operations with AI Agents (Live Demo)" by Lena Shakurova (ParsLabs) on Maven, 9 Dec 2026
+content: Free lesson "How I Run My Business Operations with AI Agents (Live Demo)" by Lena Shakurova (ParsLabs) on Maven from 9 December 2026
 notes: Extracted from the auto-generated English captions of the recording on Maven, which is streamed via HLS from Mux. The subtitle playlist (subtitles.m3u8) referenced in the HLS master playlist (found via the browser developer tools while playing the recording) lists 105 WebVTT segments of 30 seconds each, which were downloaded and combined into a single transcript. Section headings were taken and inserted from the chapter list on Maven. Obvious transcription errors have been fixed by Claude Code with no guarantees on correctness.
 ---
 

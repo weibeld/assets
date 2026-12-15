@@ -1,5 +1,7 @@
 ---
 source: https://www.innoq.com/de/podcast/180-kontinuierliche-architekturarbeit/
+type: transcript
+content: INNOQ Podcast episode 180 "Kontinuierliche Architekturarbeit: Wissen explizit machen" with Sven Johann and Gernot Starke from 8 December 2025
 notes: Content has been manually edited (fixed transcription errors, added timestamps, normalised speaker labels and formatting)
 ---
 

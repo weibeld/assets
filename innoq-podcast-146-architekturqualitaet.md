@@ -1,5 +1,7 @@
 ---
 source: https://www.innoq.com/de/podcast/146-architekturqualitaet/
+type: transcript
+content: INNOQ Podcast episode 146 "Architekturqualität: Von Stakeholder-Bedürfnissen zu konkreten Lösungen" with Sven Johann and Gernot Starke from 13 March 2024
 notes: Content has been manually edited (fixed transcription errors, normalised speaker labels and formatting)
 ---
 

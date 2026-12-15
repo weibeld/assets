@@ -1,6 +1,8 @@
 ---
 source: https://leanpub.com/documenting-software-architecture
-notes: One-to-one copy of sections 3 to 15 of _The software guidebook_ (with removed section numbers). The specific version of the book used as a source is 2022-05-28.
+type: book-excerpt
+content: Sections 3 to 15 of the book "The Software Guidebook" by Simon Brown (version 2022-05-28)
+notes: Section numbers removed
 ---
 
 ## Context
